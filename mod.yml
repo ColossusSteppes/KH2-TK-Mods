@@ -1,6 +1,6 @@
-title: WhiskyTK KH2 Mods
-originalAuthor: ColossusSteppes
-description: Stream Time Stream Time
+title: TK-KH2-Tex (KH2PCPATCH)
+originalAuthor: Unknown
+description: This is an automatically generated metadata for this KH2PCPATCH Modification.
 game: kh2
 dependencies: 
 assets:
@@ -40,6 +40,24 @@ assets:
   package: kh2_fifth
   source:
   - name: remastered\map\hb05.map\-78.dds
+- name: remastered\map\nm06.map\-22.dds
+  method: copy
+  platform: pc
+  package: kh2_fifth
+  source:
+  - name: remastered\map\nm06.map\-22.dds
+- name: remastered\map\nm08.map\-47.dds
+  method: copy
+  platform: pc
+  package: kh2_fifth
+  source:
+  - name: remastered\map\nm08.map\-47.dds
+- name: remastered\map\po05.map\-29.dds
+  method: copy
+  platform: pc
+  package: kh2_fifth
+  source:
+  - name: remastered\map\po05.map\-29.dds
 - name: remastered\map\po07.map\-33.dds
   method: copy
   platform: pc
