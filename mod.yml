@@ -70,6 +70,18 @@ assets:
   package: kh2_fifth
   source:
   - name: remastered\map\po07.map\-60.dds
+- name: remastered\obj\M_EX660_CROWD.mdlx\-0.dds
+  method: copy
+  platform: pc
+  package: kh2_fifth
+  source:
+  - name: remastered\obj\M_EX660_CROWD.mdlx\-0.dds
+- name: remastered\obj\M_EX660_E_CROWD.mdlx\-0.dds
+  method: copy
+  platform: pc
+  package: kh2_fifth
+  source:
+  - name: remastered\obj\M_EX660_E_CROWD.mdlx\-0.dds
 - name: remastered\map\tt13.map\-34.dds
   method: copy
   platform: pc
